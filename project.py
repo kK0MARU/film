@@ -2,6 +2,7 @@
 import argparse
 import datetime
 import json
+from narration import console
 import re
 import textwrap
 import subprocess
@@ -108,7 +109,7 @@ def select(scenes,out,online,report):
     return scenes
 
 def produce(text,out,voice='bm_george',width=1920,online=False,documentary=False,
-            sound=True,fx=True,audio_only=False,report=print,music=None):
+            sound=True,fx=True,audio_only=False,report=console,music=None):
     out=Path(out).resolve()
     scenes=parse(text)
     warnings=validate(scenes)

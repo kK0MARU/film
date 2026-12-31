@@ -1,5 +1,6 @@
 """One spoken sentence per cache entry. Time is tracked in PCM samples."""
 import hashlib
+import sys
 import re
 from pathlib import Path
 import numpy as np
@@ -9,6 +10,12 @@ HOME = Path(__file__).resolve().parent
 RATE = 24000
 VOICES = ("bm_george","bm_lewis","am_michael","af_heart","bf_emma")
 SPEED = .93
+
+def console(message):
+    try:
+        print(message,flush=True)
+    except UnicodeEncodeError:
+        print(message.encode(sys.stdout.encoding or 'ascii',errors='replace').decode(sys.stdout.encoding or 'ascii'),flush=True)
 
 def chunks(text):
     text = " ".join(text.split())
@@ -26,7 +33,7 @@ def chunks(text):
             sentence=sentence[cut:].strip()
         yield sentence
 
-def speak(scenes, voice="bm_george", report=print, cache=None):
+def speak(scenes, voice="bm_george", report=console, cache=None):
     if voice not in VOICES:
         raise ValueError("Unknown voice")
     cache=Path(cache or HOME/".speech")

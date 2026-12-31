@@ -1,5 +1,6 @@
 @echo off
 setlocal
+set "PYTHONUTF8=1"
 cd /d "%~dp0"
 if not exist ".venv\Scripts\python.exe" goto install
 if not exist "kokoro-v1.0.onnx" goto install

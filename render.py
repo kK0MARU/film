@@ -1,5 +1,6 @@
 """Frame streaming with bounded RAM. No external shell or GPU required."""
 import json
+from narration import console
 import subprocess
 import os
 from pathlib import Path
@@ -117,7 +118,7 @@ def frames(s,w,h,base):
     finally:
         if cap is not None:cap.release()
 
-def render(shots,out,w=1920,report=print,title='Film Studio'):
+def render(shots,out,w=1920,report=console,title='Film Studio'):
     h=w*9//16
     base=background(w,h)
     tmp=out/'video.partial.mp4'

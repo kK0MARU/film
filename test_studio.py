@@ -9,7 +9,7 @@ import cv2 as cv
 import soundfile as sf
 from project import parse,select,produce,validate,SCRIPT
 from timeline import FPS,RATE,STEP,DIAGRAMS,assemble,events
-from narration import chunks
+from narration import chunks,console
 from render import frames,background,footage
 from stock import permitted
 from studio import Studio
@@ -32,7 +32,7 @@ class TestStudio(unittest.TestCase):
 
     def test_select(self):
         rows=parse("Lava forms a crust.\nQuantum entanglement.")
-        select(rows,Path('.'),False,print)
+        select(rows,Path('.'),False,console)
         self.assertTrue(rows[0]['asset'].startswith('lava'))
         self.assertEqual(rows[1]['asset'],'card')
         self.assertFalse(permitted('file:///etc/hosts'))
@@ -46,7 +46,7 @@ class TestStudio(unittest.TestCase):
 
     def test_failure_fallback(self):
         with tempfile.TemporaryDirectory() as d,patch('project.commons',side_effect=OSError()):
-            scenes=select(parse('The forest canopy.'),Path(d),True,print)
+            scenes=select(parse('The forest canopy.'),Path(d),True,console)
             self.assertNotEqual(scenes[0]['asset'],'auto')
 
     def test_export(self):

@@ -3,6 +3,7 @@ import io
 import hashlib
 import json
 import re
+import time
 from pathlib import Path
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
@@ -51,7 +52,12 @@ def archive():
 def commons(query,folder,seen):
     params=dict(action='query',generator='search',gsrsearch=query+' filetype:bitmap haswbstatement:P275=Q6938433',
                 gsrnamespace=6,gsrlimit=10,prop='imageinfo',iiprop='url|extmetadata|size|mime',iiurlwidth=1920,format='json')
-    data=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urlencode(params),3000000))
+    for attempt in range(2):
+        data=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urlencode(params),3000000))
+        if not data.get('error'):break
+        if attempt or data['error'].get('code')!='cirrussearch-too-busy-error':
+            raise ValueError(data['error'].get('code','Search unavailable'))
+        time.sleep(2)
     pages=list(data.get('query',{}).get('pages',{}).values())
     for page in sorted(pages,key=lambda p:p.get('index',99)):
         info=page['imageinfo'][0]
