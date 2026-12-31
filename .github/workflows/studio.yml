@@ -1,0 +1,24 @@
+name: Film Studio Windows
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: windows-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install and verify Tk, Kokoro, FFmpeg and editor
+        shell: cmd
+        run: |
+          call Install.bat auto || exit /b 1
+          .venv\Scripts\python.exe -m unittest -v || exit /b 1
+          .venv\Scripts\python.exe -c "from project import produce; produce('A root grows in the darkness.\nLava forms a crust.', 'output/test', width=960)" || exit /b 1

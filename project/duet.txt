@@ -1,0 +1,64 @@
+roots2|How do you find a mate when you have no eyes?
+roots1|Imagine standing in a tunnel beneath a forest. You switch off your lamp. After a while, you can pick out the fall of individual drops of water.
+forest4|Now imagine that, somewhere within reach of your hand, two animals are calling to each other. You could stand here all night and miss the entire exchange.
+hero|One of them would fit on the tip of a pencil. The other is on the move. Between them hangs a single thread of living wood.
+duet|For a moment, let us turn the movement of that thread into sound.
+island1|On the island of Hawaii, a forest can grow on the roof of a river. The river that once ran here was made of molten rock.
+lava1|Follow a stream of lava downhill. At its centre, a steady supply of heat keeps the rock moving. Along the edges, the story is different.
+lava2|Exposed to the air, the surface cools. Dark plates of crust grow out from the banks. In places they meet, sealing the channel over.
+lava3|Through a break in that roof, you might still see a brilliant orange current. The crust above it acts as insulation.
+lava4|When the supply is cut off, the last of the molten rock can drain away. What remains is a cast of the space that it occupied.
+detail4|Walk along such a passage in your imagination. Look up. The little points of rock overhead were once soft enough to drip.
+island2|From above, the tunnel can be almost impossible to trace. Another flow may cross it. Rain finds the cracks, and in time a seed takes hold.
+forest3|One of the trees that can gain a foothold on young lava is called ohia. At first, there may be little more than a pair of leaves.
+forest1|Years later, a brush of scarlet flowers marks the ends of its branches. To find the part of this tree that matters to our story, follow the trunk down.
+forest2|Where the trunk meets the ground, roots explore narrow openings in the rock. Some find their way through the ceiling of a lava tube.
+roots3|In places they hang in curtains. Each strand is a living connection to leaves that may be turning in the wind, far overhead.
+cross|Down here, a green leaf could never gather enough light to feed itself. Yet the energy captured by the canopy reaches into the cave through those roots.
+legacy4|There is a way to make a living here, if you have the right mouthparts. And one little insect does.
+insect2|Look closely against the dark rock. The pale speck on this root is a planthopper. An adult female can be just four millimetres long.
+hero|Its scientific name is Oliarus polyphemus. The name recalls a giant with a single eye. This animal has gone one step further.
+insect4|It is blind. Its wings are reduced, its body has lost much of its colour, and it will spend its entire life underground.
+pair2|Young planthoppers have been found feeding among the hanging roots. Older individuals also venture out onto the rock, across the spaces between feeding sites.
+insect3|That presents a problem. A potential partner could be close by, just across a gap in the curtain, and still be very difficult to reach.
+field3|Many of its relatives face a version of the same problem in broad daylight. On a leafy stem, a small insect can make the plant itself vibrate.
+detail1|Try resting a fingertip on a wooden table. With your other hand, very gently scratch the surface at the far end.
+roots2|You may feel a faint disturbance under your finger. The wood carries movement from one point to another. A living root can do much the same thing.
+path|For a planthopper, the important distance is the route through the plant. Two points that nearly touch in space may be a long way apart along a branch.
+detail3|And where two roots hang side by side, a tiny gap can interrupt that route altogether. How could anyone follow a conversation taking place on such a narrow channel?
+lab1|In a lava tube on the slopes of Kilauea, researchers took recording equipment underground. They wanted to know how well a living root could carry a call.
+lab2|The trick was to turn tiny mechanical movements into an electrical signal. Once amplified, that signal could be recorded and played back.
+pulse|On a trace, a call resolves into a train of pulses. Each little rise and fall marks a burst of movement. The spaces between them are measurable too.
+insect1|To find out who was doing what, the scientists also watched pairs of insects under controlled conditions. What follows is a reconstruction of those observations.
+duet|The female is settled on a root. In most of the encounters the researchers watched, she made the first call.
+call|Listen to the pattern. We have recreated the pulses so that you can hear them. Give her a moment.
+pair3|If nothing comes back, eventually she stops. This time, somewhere along the same root, a male responds.
+reply|His call has a surprisingly similar texture. For both animals, the basic unit is a short burst, repeated again and again.
+walk|She stays where she is and calls at fairly regular intervals. He moves towards her, sometimes answering, sometimes letting a call go by.
+insect3|Imagine trying to follow him through a magnifying glass. For long stretches you might see almost nothing happen. Then a foot lifts, and the distance closes.
+duet|We have compressed the encounter. In the observations described by the researchers, the courtship alone lasted about an hour.
+pair1|And when the pair finally mated, the instruments picked up a striking change. Both animals fell silent.
+roots4|That might have been the end of the story, had every cave on the island sounded the same.
+field1|Across the flanks of the volcanoes lie tunnels of very different ages. Some had been there for thousands of years. Others were younger than the scientists studying them.
+lab3|Put two insects from different tunnels under a microscope and you might easily give them the same name. Compare their calls, and a different picture emerges.
+compare|Take a simple example. Here is a pulse train played straight through. Now listen to what happens when the same number of pulses is divided into two groups.
+pair4|We can count those pulses, time the whole call, or measure the interval from the beginning of one pulse to the beginning of the next.
+compare|In actual recordings from different caves, some calls ran continuously. Others came in distinct groups separated by silence. Even the spacing within a group could change.
+lab4|There was variation among individuals in a single cave. But the differences between populations were greater. And the differences turned up in both sexes.
+field2|In a study published in twenty thirteen, an international team brought together evidence from twenty caves. They compared body measurements, courtship signals, geology and DNA.
+sites|One idea seems obvious. Give two populations more time apart, and perhaps their calls will sound more different. So can you tell the age of a cave from its song?
+lava4|The answer appears to be no. Even in young lava flows, neighbouring populations could already have quite different calls.
+island2|The genetic evidence did show a relationship with geography. But the pattern of calls could not be read off a map in the same way.
+roots1|To understand why, consider what it takes to move into an empty tunnel. A flightless insect must somehow get there, and find a living root.
+field2|Exactly how the pioneers make the journey is difficult to observe. The researchers proposed that a new population might begin with very few arrivals.
+founders|Imagine a large population represented by these points. Their colours stand for inherited variation. Now pick just a handful to start a new colony.
+descendants|By chance, one colour is missing. Another is much more common in the small group than it was back home. Let that group multiply.
+founders|Start again with a different handful, and you can get a different result, even if the two new homes are much alike. Biologists call this the founder effect.
+lab3|The team argued that repeated events like these could help explain the remarkable differences between caves. The precise history of any one colony remains unknown.
+pair2|A difference in a courtship signal has a special consequence. It could affect the very decision that brings two animals together.
+reply|If a male encounters an unfamiliar rhythm, will he answer? Will he follow it all the way to the female?
+pair1|A recording alone cannot settle that question for every pair of populations. It gives scientists a way to ask where one species might end and another begin.
+field4|Back above ground, the light is going. At the edge of the forest, the last colours drain out of the leaves.
+legacy2|Below, the change from day to night has always been invisible. A root still hangs from the roof of an old river.
+insect1|For the insect that feeds here, this narrow strand is a place to stand, a source of food, and a way to reach another living thing.
+walk|Somewhere along it, a female calls. A pause. And in the dark, something answers.

@@ -1,0 +1,11 @@
+.venv/
+.speech/
+.stock/
+*.onnx
+*.bin
+*.backup
+*.part
+__pycache__/
+output/
+.env
+*.log
